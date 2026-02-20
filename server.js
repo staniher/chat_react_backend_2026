@@ -19,7 +19,7 @@ const io = new Server(server, {
     // Autorisation de l'origine du frontend (Vite par défaut sur le port 5173)
     origin: [
       "http://localhost:5173",
-      "http://mon_frontend.vecel.app" //frontend en ligne
+      "https://chatreactfrontend2026.vercel.app" //frontend en ligne
     ],
     
     // Méthodes HTTP autorisées
